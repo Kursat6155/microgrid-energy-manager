@@ -1,0 +1,49 @@
+{
+  "version": "v2",
+  "selected_config_id": "v2b",
+  "selection_metric": "full-year 2018 total cost (EUR)",
+  "validation_rows_csv": "results/rl_validation_2018.csv",
+  "seeds": {
+    "0": {
+      "checkpoint_step": 20000,
+      "training_updates": 20000,
+      "env_steps": 168032,
+      "validation_2018_cost_eur": 708680.9229173479,
+      "train_seconds": 131.7912785410008,
+      "weights_file": "src/mgems/rl/weights/dqn_seed0.npz"
+    },
+    "1": {
+      "checkpoint_step": 20000,
+      "training_updates": 20000,
+      "env_steps": 168032,
+      "validation_2018_cost_eur": 716306.1897123044,
+      "train_seconds": 133.5492914169954,
+      "weights_file": "src/mgems/rl/weights/dqn_seed1.npz"
+    },
+    "2": {
+      "checkpoint_step": 20000,
+      "training_updates": 20000,
+      "env_steps": 168032,
+      "validation_2018_cost_eur": 700925.4419715249,
+      "train_seconds": 133.0299396670016,
+      "weights_file": "src/mgems/rl/weights/dqn_seed2.npz"
+    },
+    "3": {
+      "checkpoint_step": 20000,
+      "training_updates": 20000,
+      "env_steps": 168032,
+      "validation_2018_cost_eur": 696207.0137646098,
+      "train_seconds": 131.87688570800674,
+      "weights_file": "src/mgems/rl/weights/dqn_seed3.npz"
+    },
+    "4": {
+      "checkpoint_step": 20000,
+      "training_updates": 20000,
+      "env_steps": 168032,
+      "validation_2018_cost_eur": 712705.0527081597,
+      "train_seconds": 114.66116879200126,
+      "weights_file": "src/mgems/rl/weights/dqn_seed4.npz"
+    }
+  },
+  "mean_validation_2018_cost_eur": 706964.9242147894
+}

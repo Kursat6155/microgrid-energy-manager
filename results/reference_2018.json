@@ -1,0 +1,23 @@
+{
+  "year": 2018,
+  "lower_bound_cost_eur": 659413.787754829,
+  "costs_eur": {
+    "lower_bound_lp": 659413.787754829,
+    "rule_tou": 674212.6134799689,
+    "mpc_milp": 669275.4717048119,
+    "mpc_milp_intraday": 667046.4893342927
+  },
+  "solve_time_s": {
+    "lower_bound_lp": 1.0708375419999356,
+    "rule_tou": 0.08643866700003855,
+    "mpc_milp": 642.5859458330015,
+    "mpc_milp_intraday": 644.0118458750003
+  },
+  "gap_to_lb_pct": {
+    "lower_bound_lp": 0.0,
+    "rule_tou": 2.244239656487444,
+    "mpc_milp": 1.4955228618376193,
+    "mpc_milp_intraday": 1.1574980264594523
+  },
+  "note": "2018 validation references used for RL checkpoint selection and same-year gap comparison."
+}

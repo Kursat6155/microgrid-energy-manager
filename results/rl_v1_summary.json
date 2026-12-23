@@ -1,0 +1,34 @@
+{
+  "version": "v1",
+  "note": "First DQN version already evaluated once on 2019 before the improved version; 2019 results were not used to choose the improvements.",
+  "seeds": {
+    "0": {
+      "total_cost_eur": 675883.1086100899,
+      "gap_to_lb_pct": 12.284225518998722
+    },
+    "1": {
+      "total_cost_eur": 663386.9905108371,
+      "gap_to_lb_pct": 10.208249769798593
+    },
+    "2": {
+      "total_cost_eur": 676901.3546696843,
+      "gap_to_lb_pct": 12.453386382368208
+    },
+    "3": {
+      "total_cost_eur": 664684.2066934537,
+      "gap_to_lb_pct": 10.42375584257996
+    },
+    "4": {
+      "total_cost_eur": 674634.6636318282,
+      "gap_to_lb_pct": 12.076821789416735
+    }
+  },
+  "mean_total_cost_eur": 671098.0648231787,
+  "std_total_cost_eur": 6513.075144991946,
+  "min_total_cost_eur": 663386.9905108371,
+  "max_total_cost_eur": 676901.3546696843,
+  "mean_gap_to_lb_pct": 11.489287860632455,
+  "std_gap_to_lb_pct": 1.082014906255557,
+  "validation_2018_selected_mean_eur": 707029.4060458835,
+  "env_steps_note": "First version env_steps metadata was wrong; corrected rows are in rl_validation_2018.csv."
+}

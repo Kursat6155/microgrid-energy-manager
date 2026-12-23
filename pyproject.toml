@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mgems"
+version = "0.1.0"
+description = "Microgrid energy management simulator for comparing rules, optimisation and (later) reinforcement learning on one unseen year."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Kürşat Deniz"}
+]
+keywords = ["microgrid", "energy management", "optimisation", "MILP", "battery"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "numpy",
+  "scipy>=1.11",
+  "matplotlib",
+  "tzdata; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+rl = ["torch"]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/Kursat6155/microgrid-energy-manager"
+Repository = "https://github.com/Kursat6155/microgrid-energy-manager"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mgems = [
+  "tuned_parameters.json",
+  "data/pv/*.csv",
+  "data/pv/SOURCES.md",
+  "rl/weights/*.npz",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

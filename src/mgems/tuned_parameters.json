@@ -1,0 +1,234 @@
+{
+  "rule_tou": {
+    "f3_target_soc": 0.6,
+    "f1_gen_threshold_kw": 120.0,
+    "f2_gen_threshold_kw": 200.0,
+    "tuned_on_year": 2017,
+    "training_cost_2017_eur": 668697.5913389896,
+    "confirmation_cost_2018_eur": 674212.6134799689,
+    "search": {
+      "target_grid": [
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "threshold_grid_kw": [
+        0.0,
+        80.0,
+        120.0,
+        160.0,
+        200.0,
+        250.0,
+        300.0,
+        350.0,
+        400.0,
+        450.0,
+        500.0,
+        600.0,
+        700.0,
+        800.0,
+        900.0,
+        1000.0,
+        1200.0
+      ],
+      "combinations": 2312
+    },
+    "top5_2017": [
+      {
+        "f3_target_soc": 0.6,
+        "f1_gen_threshold_kw": 120.0,
+        "f2_gen_threshold_kw": 200.0,
+        "total_cost_2017_eur": 668697.5913389896
+      },
+      {
+        "f3_target_soc": 0.5,
+        "f1_gen_threshold_kw": 120.0,
+        "f2_gen_threshold_kw": 200.0,
+        "total_cost_2017_eur": 668719.9876750074
+      },
+      {
+        "f3_target_soc": 0.6,
+        "f1_gen_threshold_kw": 120.0,
+        "f2_gen_threshold_kw": 400.0,
+        "total_cost_2017_eur": 668721.3996119311
+      },
+      {
+        "f3_target_soc": 0.6,
+        "f1_gen_threshold_kw": 120.0,
+        "f2_gen_threshold_kw": 160.0,
+        "total_cost_2017_eur": 668725.9122741173
+      },
+      {
+        "f3_target_soc": 0.5,
+        "f1_gen_threshold_kw": 120.0,
+        "f2_gen_threshold_kw": 160.0,
+        "total_cost_2017_eur": 668730.8219121324
+      }
+    ]
+  },
+  "mpc": {
+    "terminal_value_eur_per_kwh": 0.15,
+    "tuned_on_years": [
+      2017,
+      2018
+    ],
+    "sample_weeks": [
+      {
+        "year": 2017,
+        "start_day": 15,
+        "hours": 168
+      },
+      {
+        "year": 2017,
+        "start_day": 195,
+        "hours": 168
+      },
+      {
+        "year": 2018,
+        "start_day": 105,
+        "hours": 168
+      },
+      {
+        "year": 2018,
+        "start_day": 285,
+        "hours": 168
+      }
+    ],
+    "training_total_cost_eur": 49395.53913676367,
+    "grid_values": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ]
+  },
+  "mpc_intraday": {
+    "window_hours": 8,
+    "ratio_min": 0.3,
+    "ratio_max": 1.7,
+    "decay": 0.95,
+    "tuned_on_years": [
+      2017,
+      2018
+    ],
+    "sample_weeks": [
+      {
+        "year": 2017,
+        "start_day": 15,
+        "hours": 168,
+        "warmup_hours": 192
+      },
+      {
+        "year": 2017,
+        "start_day": 105,
+        "hours": 168,
+        "warmup_hours": 192
+      },
+      {
+        "year": 2017,
+        "start_day": 195,
+        "hours": 168,
+        "warmup_hours": 192
+      },
+      {
+        "year": 2018,
+        "start_day": 25,
+        "hours": 168,
+        "warmup_hours": 192
+      },
+      {
+        "year": 2018,
+        "start_day": 105,
+        "hours": 168,
+        "warmup_hours": 192
+      },
+      {
+        "year": 2018,
+        "start_day": 195,
+        "hours": 168,
+        "warmup_hours": 192
+      }
+    ],
+    "training_total_cost_eur": 164747.55347054236,
+    "per_week_costs_eur": [
+      36076.03949258309,
+      16879.172961204174,
+      27894.952607027994,
+      35207.98878467445,
+      21142.479427809412,
+      27546.920197243242
+    ],
+    "grid": {
+      "window_hours": [
+        4,
+        6,
+        8
+      ],
+      "clip_pairs": [
+        [
+          0.3,
+          1.7
+        ],
+        [
+          0.5,
+          1.5
+        ],
+        [
+          0.7,
+          1.3
+        ]
+      ],
+      "decay": [
+        0.7,
+        0.85,
+        0.95
+      ],
+      "combinations": 27
+    },
+    "top5": [
+      {
+        "window_hours": 8,
+        "ratio_min": 0.3,
+        "ratio_max": 1.7,
+        "decay": 0.95,
+        "total_cost_eur": 164747.55347054236
+      },
+      {
+        "window_hours": 8,
+        "ratio_min": 0.5,
+        "ratio_max": 1.5,
+        "decay": 0.95,
+        "total_cost_eur": 164776.50332955946
+      },
+      {
+        "window_hours": 4,
+        "ratio_min": 0.3,
+        "ratio_max": 1.7,
+        "decay": 0.95,
+        "total_cost_eur": 164785.8402874522
+      },
+      {
+        "window_hours": 6,
+        "ratio_min": 0.3,
+        "ratio_max": 1.7,
+        "decay": 0.95,
+        "total_cost_eur": 164802.58236343038
+      },
+      {
+        "window_hours": 4,
+        "ratio_min": 0.5,
+        "ratio_max": 1.5,
+        "decay": 0.95,
+        "total_cost_eur": 164807.5806642362
+      }
+    ]
+  }
+}

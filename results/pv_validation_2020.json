@@ -1,0 +1,55 @@
+{
+  "year": 2020,
+  "n_hours": 8784,
+  "openmeteo_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.41&longitude=8.93&start_date=2020-01-01&end_date=2021-01-01&hourly=global_tilted_irradiance%2Ctemperature_2m&tilt=35.0&azimuth=0&models=era5&timezone=UTC",
+  "pvgis_2020_source": "https://raw.githubusercontent.com/Kursat6155/hydrogen-power-model/main/data/pvgis/genova_it_2020.csv",
+  "model": {
+    "tilt_deg": 35.0,
+    "azimuth_deg": 0,
+    "system_loss": 0.14,
+    "time_alignment": "Open-Meteo global_tilted_irradiance is the mean of the preceding hour; labels shifted by one hour so row t is the mean over [t, t+1)"
+  },
+  "calibration_factor_used_in_fetch": 1.0510149379783398,
+  "calibration_factor_recomputed": 1.0510149379783398,
+  "calibration_method": "ratio of PVGIS 2020 annual yield to uncalibrated model yield",
+  "annual_yield_kwh_per_kwp": {
+    "uncalibrated_model": 1321.7309286508248,
+    "pvgis_2020": 1389.15895,
+    "calibrated_model": 1389.1589500000002
+  },
+  "lags": [
+    {
+      "lag_hours": -2,
+      "correlation": 0.7930658375074732,
+      "rmse_calibrated_w_per_kwp": 147.1179292509652,
+      "rmse_uncalibrated_w_per_kwp": 144.4785902556392
+    },
+    {
+      "lag_hours": -1,
+      "correlation": 0.936402507713754,
+      "rmse_calibrated_w_per_kwp": 81.64460854559144,
+      "rmse_uncalibrated_w_per_kwp": 81.38300584515778
+    },
+    {
+      "lag_hours": 0,
+      "correlation": 0.9902333638107844,
+      "rmse_calibrated_w_per_kwp": 32.268432761497344,
+      "rmse_uncalibrated_w_per_kwp": 35.659245972019775
+    },
+    {
+      "lag_hours": 1,
+      "correlation": 0.9239562833243092,
+      "rmse_calibrated_w_per_kwp": 89.25406439389215,
+      "rmse_uncalibrated_w_per_kwp": 88.6595598028511
+    },
+    {
+      "lag_hours": 2,
+      "correlation": 0.7726098956967015,
+      "rmse_calibrated_w_per_kwp": 154.21139557021755,
+      "rmse_uncalibrated_w_per_kwp": 151.35317106809407
+    }
+  ],
+  "best_lag_hours": 0,
+  "lag0_correlation": 0.9902333638107844,
+  "lag0_rmse_calibrated_w_per_kwp": 32.268432761497344
+}

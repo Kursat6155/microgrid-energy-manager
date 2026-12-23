@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "microgrid-energy-manager (mgems)"
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+authors:
+  - family-names: "Deniz"
+    given-names: "Kürşat"
+    website: "https://kursatdeniz.me"
+repository-code: "https://github.com/Kursat6155/microgrid-energy-manager"
+abstract: >-
+  One microgrid, one simulator and one cost function for comparing rule-based,
+  mathematical-optimisation and reinforcement-learning controllers on the same
+  unseen year.
