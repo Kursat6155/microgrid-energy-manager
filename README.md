@@ -311,6 +311,14 @@ docs/              basics, model, optimisation, RL notes, results and figures
 results/           benchmark, tuned parameters, PV validation, RL logs, 2018 refs
 ```
 
+## Related projects
+
+- [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): frequency, cascades and a year of grid operation, with a [browser game](https://kursat6155.github.io/grid-operator-sim/).
+- [italy-load-forecasting](https://github.com/Kursat6155/italy-load-forecasting): day-ahead forecasting of Italian electricity demand.
+- [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
+
+All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: keep the simulator as the
