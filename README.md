@@ -316,6 +316,7 @@ results/           benchmark, tuned parameters, PV validation, RL logs, 2018 ref
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): frequency, cascades and a year of grid operation, with a [browser game](https://kursat6155.github.io/grid-operator-sim/).
 - [italy-load-forecasting](https://github.com/Kursat6155/italy-load-forecasting): day-ahead forecasting of Italian electricity demand.
 - [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
+- [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
