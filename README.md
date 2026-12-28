@@ -318,6 +318,8 @@ results/           benchmark, tuned parameters, PV validation, RL logs, 2018 ref
 - [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 
+Try the idea in the browser: [reinforcement learning](https://eigenarium.com/en/sim/reinforcement-learning/) compares Q-learning with value iteration on a grid you can repaint. It is part of Eigenarium, my free simulation site.
+
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
 ## Contributing
