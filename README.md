@@ -1,4 +1,4 @@
-# microgrid-energy-manager (`mgems`)
+# Microgrid Energy Manager: Rules, Optimisation and Reinforcement Learning Compared
 
 One microgrid, one simulator, one cost function: compare rule-based control,
 mathematical optimisation and reinforcement learning on the same unseen year.
@@ -318,9 +318,14 @@ results/           benchmark, tuned parameters, PV validation, RL logs, 2018 ref
 - [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 
-Try the idea in the browser: [reinforcement learning](https://eigenarium.com/en/sim/reinforcement-learning/) compares Q-learning with value iteration on a grid you can repaint. It is part of Eigenarium, my free simulation site.
-
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
+## Related simulations
+
+- [Reinforcement Learning](https://eigenarium.com/en/sim/reinforcement-learning/): Q-learning and value iteration on a grid you can repaint.
+- [Neural Network](https://eigenarium.com/en/sim/neural-network/): how the network inside a deep Q-learning agent is trained.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contributing
 
